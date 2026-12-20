@@ -23,7 +23,7 @@ https://github.com/hacdias/webdav#configuration&#xD;
   <Category>Backup: Cloud: Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:6060]</WebUI>
   <TemplateURL/>
-  <Icon>https://cdn3.iconfinder.com/data/icons/user-interface-and-web-5/97/219-512.png</Icon>  
+  <Icon>https://raw.githubusercontent.com/Unlearned6688/unraid-templates/main/icons/webdav-icon.png</Icon>  
   <Config Name="Port" Target="6060" Default="6060" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">6060</Config>
   <Config Name="WebDAV data path" Target="/data" Default="/mnt/user/appdata/webdav" Mode="rw" Description="Where your WebDAV directories and files will be found" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/webdav</Config>
   <Config Name="WebDAV config file" Target="/config.yml" Default="/mnt/user/appdata/webdav/config.yml" Mode="ro" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/webdav/config.yml</Config>

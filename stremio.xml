@@ -32,7 +32,6 @@ For now, any issues with this template or any other templates I have created can
 If you create an issue, provide as much detail on what is happening, what you expect, your full setup, and other relevant info as possible. Thank you.</Overview>
   <Category>MediaApp:Video MediaApp:Other MediaServer:Video Network:Web</Category>
   <WebUI>http://[IP]:[PORT:8080]</WebUI>
-  <Icon>https://www.stremio.com/website/stremio-logo-small.png</Icon>
   <ExtraParams>--restart unless-stopped</ExtraParams>  
   <Config Name="Port" Target="8080" Default="8080" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8080</Config>
   <Config Name="http server port" Target="11470" Default="11470" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">11470</Config>
